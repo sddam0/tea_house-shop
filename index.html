@@ -16,22 +16,25 @@
  <!-- tawilwindd -->
    <script src="https://cdn.tailwindcss.com"></script>
 
-    <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            clifford: '#da373d',
-          }
-        }
+   <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        clifford: '#da373d',
+      },
+      fontFamily: {
+        manrope: ['Manrope', 'sans-serif']
       }
-    }
-  </script>
+    },
+  },
+}
+</script>
 
     <title>Tea House Shop</title>
     
 </head>
-<body>
+<body class="font-manrope">
     <!-- Main content -->
      <main class="max-w-screen-xl mx-auto px-16 lg:px-28">
 
@@ -56,7 +59,7 @@ Tea House</h1>
                   <img class="w-full" src="./images/banner.png" alt="">
                  </div>
                  <!-- card -->
-                  <div class="absolute flex items-center bg-white shadow-lg px-2 py-2 md:px-10 lg:py-4 rounded-lg top-28 md:top-80 md:left-32 lg:left-28">
+                  <div class="absolute flex items-center bg-white shadow-lg px-2 py-2 md:px-10 lg:py-4 rounded-lg top-[65%] left-[8%] md:top-[70%] md:left-[10%]">
                     <!-- icon -->
                      <div><i class="fa-solid fa-star text-2xl text-amber-500"></i></div>
                      <!-- text -->
@@ -233,8 +236,92 @@ Tea House</h1>
 
            </section>
 
-
-
      </main>
+
+     <!-- Footer section -->
+
+           <footer class="bg-orange-100 text-gray-700 py-10 px-4 md:px-16">
+
+            <div class="w-9/12 mx-auto">
+              <!-- logo -->
+               <div class="mb-8 flex justify-between">
+                <img class="mb-8" src="./images/cup.png" alt="">
+                <div class="flex items-center gap-2">
+                  <h4>Ready to get started?</h4>
+                  <button class="bg-gradient-to-r from-orange-500 to-red-500 px-3 py-2 rounded-lg text-white font-bold border-none">Get Started</button>
+      
+                </div>
+               </div>
+               <!-- links -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                  <!-- first-colum -->
+                   <div>
+                    <h3 class="font-semibold text-lg mb-3">Quick Links</h3>
+                    <ul class="space-y-2">
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Home</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">About Us</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Insurance</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Privacy Policy</a>
+                      </li>
+                    </ul>
+                   </div>
+                   <!-- secound-colum -->
+                   <div>
+                    <h3 class="font-semibold text-lg mb-3">Our Services</h3>
+                    <ul class="space-y-2">
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Home</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">About Us</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Insurance</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Privacy Policy</a>
+                      </li>
+                    </ul>
+                   </div>
+                   <!-- third-colum -->
+                   <div>
+                    <h3 class="font-semibold text-lg mb-3">Help</h3>
+                    <ul class="space-y-2">
+                      <li>
+                        <a class="hover:text-orange-600" href="#">Home</a>
+                      </li>
+                      <li>
+                        <a class="hover:text-orange-600" href="#">About Us</a>
+                      </li>
+        
+                    </ul>
+                   </div>
+                   <!-- Fourth column -->
+                    <div>
+                      <h3 class="font-semibold text-lg mb-3">Subscribe to our newsletter</h3>
+                      <div class="flex flex-col space-y-2">
+                        <div><input placeholder="Email Address" type="text" class="bg-transparent border-b-2 border-black w-4/6" /><i class="fa-solid fa-chevron-right w-7 h-7 bg-orange-600 inline-flex rounded-full text-white justify-center items-center"></i></div>
+                        <div class="flex justify-around w-2/5 mb-2 mt-8">
+                          <i class="fa-brands fa-facebook"></i>
+                          <i class="fa-brands fa-square-instagram"></i>
+                          <i class="fa-brands fa-square-twitter"></i>
+                        </div>
+
+                      </div>
+                    </div>
+                    <div class="text-center pt-4 mt-4">
+                      <p class="text-sm text-gray-600">@ 2027 UIDesign.to - All rights reserved.</p>
+                    </div>
+                </div>
+            </div>  
+           </footer>
+
 </body>
 </html>
